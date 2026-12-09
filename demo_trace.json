@@ -1,0 +1,28 @@
+{
+ "trace": {
+  "task_type": "gene_claim",
+  "module": "DOR",
+  "stages": [
+   "context",
+   "analysis",
+   "audit",
+   "report"
+  ],
+  "checks": [
+   "namespace",
+   "coverage",
+   "independence",
+   "rule",
+   "conflict"
+  ],
+  "n_claims": 3,
+  "audit_signature": "audit:3:791849645903"
+ },
+ "lines": [
+  "task: gene_claim",
+  "claims: 3",
+  "states: Tier 2=1, abstained=1, context-dependent=1",
+  "boundary: sample-level independence not fully auditable"
+ ],
+ "signature": "audit:3:791849645903"
+}

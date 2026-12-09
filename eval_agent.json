@@ -1,0 +1,49 @@
+{
+ "failure_codes": [
+  [
+   "missing_field",
+   "pass"
+  ],
+  [
+   "needs_confirmation",
+   "pass"
+  ],
+  [
+   "cannot_audit",
+   "pass"
+  ],
+  [
+   "contract_violation",
+   "pass"
+  ],
+  [
+   "data_integrity",
+   "pass"
+  ],
+  [
+   "not_implemented",
+   "pass"
+  ],
+  [
+   "out_of_scope",
+   "pass"
+  ]
+ ],
+ "ablation": [
+  [
+   "drop auditor signature",
+   "refused (contract_violation)"
+  ],
+  [
+   "plan without audit stage",
+   "refused (contract_violation)"
+  ]
+ ],
+ "replay": [
+  "identical",
+  [
+   "3efc62339d0ae099",
+   "3efc62339d0ae099"
+  ]
+ ]
+}

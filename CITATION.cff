@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the manuscript and this repository."
+title: "Admissibility audit for cross-cohort transcriptomic claims"
+authors:
+  - family-names: Miao
+    given-names: Jianliang
+  - family-names: Chen
+    given-names: Xi
+  - family-names: Lang
+    given-names: Tingyu
+  - family-names: Li
+    given-names: Hongli
+  - family-names: Liang
+    given-names: Xiaolei
+year: 2026
+license: MIT
+type: software
+keywords:
+  - cross-cohort evidence
+  - claim admissibility
+  - transcriptomics
+  - reproducibility

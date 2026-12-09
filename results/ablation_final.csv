@@ -1,0 +1,6 @@
+ablation,confirmatory,exploratory
+no_multiple_testing,1613,63
+no_calibration,1304,2316
+no_direction,57,63
+no_coverage_gate,67,77
+no_namespace_mask,112,121
