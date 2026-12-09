@@ -37,13 +37,16 @@ results/      frozen tables behind every number reported in the manuscript
 
 | File | Contents |
 |---|---|
-| `results/verdicts_final.csv` | one row per submitted identifier (76,752) with k, q and evidence state |
 | `results/sd_null_by_k_human5.csv` | frozen calibration table SD_null(k) |
 | `results/fpr_by_k.csv` | realised false-positive rate before and after calibration |
 | `results/ablation_final.csv` | evidence-state composition with one check removed |
 | `results/drop_by_cohort.csv` | leave-one-cohort-out grade changes per cohort |
 | `results/threshold_sensitivity.csv` | q-threshold sensitivity |
 | `results/passing_effect_sizes.csv` | pooled effect size, 95% CI and I² for the 107 graded results |
+
+The per-identifier verdict table (76,752 rows) is not redistributed. It is derived entirely from
+public GEO series and can be regenerated with `code/agent_run.py`; the aggregated tables above
+reproduce every number reported in the manuscript.
 
 Key numbers: 76,752 identifiers → 34,006 standard symbols → 8,044 blocking-rule passes →
 107 graded results (44 Tier 1, 63 Tier 2); 63 of 107 (58.9%) change grade when one cohort is
